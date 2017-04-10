@@ -1,5 +1,8 @@
 # Description générale 
-![](https://www.google.ro/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiMzJ2B2ZrTAhUDOxQKHbCOBp8QjRwIBw&url=http%3A%2F%2Fwww.belote.com%2Farticles-belote%2Fregles-belote-avec-annonces%2F&psig=AFQjCNEaSSqjB3-LuvJh0m0hMVvUCEpM5A&ust=1491941298620385)
+
+![http://www.belote.com/fileadmin/user_upload/belote/Articles/Coinche_rules/306x141_belote_regles_coinche_02.jpg](http://www.belote.com/fileadmin/user_upload/belote/Articles/Coinche_rules/306x141_belote_regles_coinche_02.jpg)
+
+
 Une partie de belote est constituée de nombreux événements successifs. Le tableau suivant regroupe les grandes étapes d’une partie :
 
 
@@ -18,7 +21,9 @@ Une partie de belote est constituée de nombreux événements successifs. Le tab
 7 Déterminer les scores de chaque équipe
 
 
+**Valeurs des cartes:**
 
+![http://www.belote.com/fileadmin/user_upload/belote/Articles/Coinche_rules/653x574_belote_regles_coinche_03.jpg](http://www.belote.com/fileadmin/user_upload/belote/Articles/Coinche_rules/653x574_belote_regles_coinche_03.jpg)
 
 Pour en savoir plus sur les regles du jeu, veuillez consulter les liens suivantes:
 http://www.beloteenligne.fr/regles-belote-classique.php
