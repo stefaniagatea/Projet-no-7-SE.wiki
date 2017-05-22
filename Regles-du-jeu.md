@@ -1,0 +1,3 @@
+La belote est un jeu de cartes qui se pratique à quatre avec un jeu de 32 cartes. Les joueurs sont répartis en équipe(s) de deux joueurs, les membres de la même équipe restent face a face, ayant à leur droite et à leur gauche chacun des joueurs adverses. C'est un jeu à contrat, dans le sens où l'une des deux équipes s'engage à faire plus de points que l'adversaire.
+
+	Une fois les 8 levées du jeu de la carte effectuées, un joueur de chaque équipe additionne les points correspondants aux cartes des plis faits par son équipe. Si celle-ci a fait le dernier pli, il rajoute 10 points au total obtenu. Il s'agit de la règle du « dix de der » – der est le diminutif de dernière levée.
